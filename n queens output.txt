@@ -1,0 +1,7 @@
+---- N-Queens Problem ----
+
+Solving 8-Queens Problem using Backtracking:
+One solution (columns per row): [0, 4, 7, 5, 2, 6, 1, 3]
+
+Solving 8-Queens Problem using Branch & Bound:
+One solution (columns per row): [0, 4, 7, 5, 2, 6, 1, 3]
